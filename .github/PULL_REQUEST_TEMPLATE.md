@@ -1,27 +1,15 @@
-<!-- Keep the description proportional to the diff. Delete every section and line that does not apply. -->
-<!-- Title: gitmoji + conventional commit, scoped to service and env — 🚑 fix(devices/production): inherit chart CPU limit -->
+<!-- Describe the change, not the effort. Delete anything that does not apply. -->
 
 ## Change
 
 What changes, in one or two lines.
 
-## Problem
+## Why
 
-The failure, requirement or constraint behind it. Give the smallest evidence that proves it — a log line, a measurement, a reproduction — not a narrative.
+The failure, requirement or constraint — with the smallest evidence that proves it: a log line, a measurement, a reproduction.
 
-## Verification
+## Risk
 
-How you know it works, and where it was checked. Name the environment.
+What breaks if this is wrong, and how it is reverted.
 
-## Platform impact
-
-- **Environments**: unstable / qa / production, and whether a gitops image pin or chart version range has to move with this
-- **Migration**: reversible? safe to land on the shared pre-merge database?
-- **Contract**: integration event or shared type added or changed, so ServiceDefaults needs a republish and a version bump
-- **Tenancy**: new reads and writes stay tenant-scoped
-- **Config or secret**: wired end to end — Vault, VSO, chart env, code default — not just stored
-- **Rollback**: the revert, or why a revert alone is not enough
-
-## Out of scope
-
-Known follow-ups deliberately excluded, so reviewers do not ask for them.
+Call out what a reviewer cannot see in the diff: a shared database, a contract consumers already depend on, or a step that must happen out of band and in what order.
