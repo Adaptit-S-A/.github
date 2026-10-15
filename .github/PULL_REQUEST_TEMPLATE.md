@@ -8,15 +8,15 @@ What changes, in two or three lines. Link the work item: `KAN-XXX`.
 
 The failure, requirement or constraint behind it, with the smallest evidence that proves it — a log line, a measurement, a reproduction.
 
-## Validation
+## ✅ Validation
 
 What was run and observed, and where. Name the environment and the check: tests, a local run, a QA deploy, a query, a probe against the live endpoint.
 
-## Rollout and rollback
+## 🚀 Rollout and rollback
 
 How this reaches each environment, anything that must happen out of band and in what order, and how it is undone. Say so if a revert alone is not sufficient — a migration already applied, a contract consumers have adopted, or an imperative change Argo cannot see.
 
-## Blast radius
+## 💥 Blast radius
 
 What else this touches. Where relevant:
 
